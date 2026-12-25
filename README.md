@@ -10,7 +10,7 @@
 
 ## 📖 Contexto e Motivação (Storytelling)
 
-A motivação do projeto nasceu da escassez de soluções didáticas e nativas de auditoria e *anti-cheat* para sistemas Linux. Originalmente, o **TuxGuard** foi concebido como o módulo de **Gamification** de uma pesquisa de mestrado (PPGCC/UFSC) — com o objetivo de gerar um ambiente simulado e controlado para produzir datasets reais de telemetria (`player_input`, intervalos de ação e desconexões) antes de avançar para análises em larga escala.
+A motivação do projeto nasceu da escassez de soluções didáticas e nativas de auditoria e *anti-cheat* para sistemas Linux. Originalmente, o **TuxGuard** foi concebido como o módulo de **Gamification** da disciplina isolada (INE410129 Computação Paralela) do mestrado da UFSC (PPGCC); com o objetivo de gerar um ambiente simulado e controlado para produzir datasets reais de telemetria (`player_input`, intervalos de ação e desconexões) antes de avançar para análises em larga escala e paralelismo (HPC, não abordado e compartilhado através deste repositório).
 
 Ao isolar a camada de gamificação, o projeto se torna uma excelente ferramenta prática para o ensino técnico em TI, unindo **lógica de programação**, **redes (cliente-servidor)**, **interface gráfica (Pygame)**, **manipulação de dados estruturados (JSON/NDJSON)** e **estatística básica aplicada** (desvio padrão para diferenciar humanos de bots).
 
