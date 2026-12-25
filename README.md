@@ -14,6 +14,8 @@ A motivação do projeto nasceu da escassez de soluções didáticas e nativas d
 
 Ao isolar a camada de gamificação, o projeto se torna uma excelente ferramenta prática para o ensino técnico em TI, unindo **lógica de programação**, **redes (cliente-servidor)**, **interface gráfica (Pygame)**, **manipulação de dados estruturados (JSON/NDJSON)** e **estatística básica aplicada** (desvio padrão para diferenciar humanos de bots).
 
+![Fonte: Slide de Apresentação](imagens/motivacao.png)
+
 ---
 
 ## 🎯 O Problema
