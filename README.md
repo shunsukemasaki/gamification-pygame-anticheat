@@ -10,7 +10,7 @@
 
 ## 📖 Contexto e Motivação (Storytelling)
 
-A motivação do projeto nasceu da escassez de soluções didáticas e nativas de auditoria e *anti-cheat* para sistemas Linux (e aqui no GitHub, somente esta parte de Gamification, funciona para Windows também). Originalmente, o **TuxGuard** foi concebido como o módulo de **Gamification** da disciplina isolada (INE410129 Computação Paralela) do mestrado da UFSC (PPGCC); com o objetivo de gerar um ambiente simulado e controlado para produzir datasets reais de telemetria (`player_input`, intervalos de ação e desconexões) antes de avançar para análises em larga escala e paralelismo (HPC, não abordado e compartilhado através deste repositório).
+A motivação do projeto nasceu da escassez de soluções didáticas e nativas de auditoria e *anti-cheat* para sistemas Linux (todo o código também é compatível com Windows). Originalmente, o **TuxGuard** foi concebido como o módulo de **Gamification** da disciplina isolada (INE410129 Computação Paralela) do mestrado da UFSC (PPGCC); com o objetivo de gerar um ambiente simulado e controlado para produzir datasets reais de telemetria (`player_input`, intervalos de ação e desconexões) antes de avançar para análises em larga escala e paralelismo (HPC, não abordado e compartilhado através deste repositório).
 
 Ao isolar a camada de gamificação, o projeto se torna uma excelente ferramenta prática para o ensino técnico em TI, unindo **lógica de programação**, **redes (cliente-servidor)**, **interface gráfica (Pygame)**, **manipulação de dados estruturados (JSON/NDJSON)** e **estatística básica aplicada** (desvio padrão para diferenciar humanos de bots).
 
@@ -22,7 +22,7 @@ Ao isolar a camada de gamificação, o projeto se torna uma excelente ferramenta
 
 Em jogos multiplayer e aplicações interativas, é difícil testar regras de validação e detecção de comportamento anômalo sem uma fonte real de eventos. Como diferenciar, de forma simples e auditável:
 - Um **jogador humano**, com intervalos de resposta variáveis e irregulares;
-- Um **bot automatizado**, com ações repetitivas e intervalos de tempo quase constantes (`stdev` muito baixo)?
+- Um **bot automatizado**, com ações repetitivas e intervalos de tempo quase constantes (`stdev` baixo, variação mínima)
 
 O TuxGuard resolve isso criando o próprio "laboratório vivo": um servidor central recebe os comandos, registra cada evento em formato `.NDJSON`, aplica uma heurística estatística e exibe o banimento em tempo real na tela do cliente infrator.
 
