@@ -149,8 +149,3 @@ Desenvolvi integralmente a arquitetura cliente-servidor, a interface em Pygame, 
 Obs.: também funciona no Windows! ;( Somente a parte de Paralelismo que é feita exclusivamente para Linux, pois utiliza OpenMP/MPI, CUDA e C; códigos não contemplados neste repositório devido a complexidade e utilizar mais linguagens de programação, fugir do foco didático e aprofundar no nível de Mestrado...*.
 
 ---
-
-## 👤 Autor
-
-**Jonathan Wolff Andrade**  
-Projeto originalmente concebido no contexto de pesquisa na **UFSC (PPGCC)** e adaptado como material didático de desenvolvimento em Python.
