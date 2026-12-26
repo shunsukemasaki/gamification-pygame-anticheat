@@ -10,7 +10,7 @@
 
 ## 📖 Contexto e Motivação (Storytelling)
 
-A motivação do projeto nasceu da escassez de soluções didáticas e nativas de auditoria e *anti-cheat* para sistemas Linux. Originalmente, o **TuxGuard** foi concebido como o módulo de **Gamification** da disciplina isolada (INE410129 Computação Paralela) do mestrado da UFSC (PPGCC); com o objetivo de gerar um ambiente simulado e controlado para produzir datasets reais de telemetria (`player_input`, intervalos de ação e desconexões) antes de avançar para análises em larga escala e paralelismo (HPC, não abordado e compartilhado através deste repositório).
+A motivação do projeto nasceu da escassez de soluções didáticas e nativas de auditoria e *anti-cheat* para sistemas Linux (e aqui no GitHub, somente esta parte de Gamification, funciona para Windows também). Originalmente, o **TuxGuard** foi concebido como o módulo de **Gamification** da disciplina isolada (INE410129 Computação Paralela) do mestrado da UFSC (PPGCC); com o objetivo de gerar um ambiente simulado e controlado para produzir datasets reais de telemetria (`player_input`, intervalos de ação e desconexões) antes de avançar para análises em larga escala e paralelismo (HPC, não abordado e compartilhado através deste repositório).
 
 Ao isolar a camada de gamificação, o projeto se torna uma excelente ferramenta prática para o ensino técnico em TI, unindo **lógica de programação**, **redes (cliente-servidor)**, **interface gráfica (Pygame)**, **manipulação de dados estruturados (JSON/NDJSON)** e **estatística básica aplicada** (desvio padrão para diferenciar humanos de bots).
 
@@ -145,7 +145,5 @@ Desenvolvi integralmente a arquitetura cliente-servidor, a interface em Pygame, 
 - Ambiente multiplayer 2D funcional e leve para Linux, com áudio, radar e feedback visual de ações e banimentos.
 - Separação nítida e auditável entre comportamento humano (`stdev` elevado) e automação mecânica (`stdev` próximo de zero).
 - Base de código enxuta, visual e pronta para demonstrações em sala de aula e geração de datasets para estudos posteriores.
-
-Obs.: também funciona no Windows! ;( Somente a parte de Paralelismo que é feita exclusivamente para Linux, pois utiliza OpenMP/MPI, CUDA e C; códigos não contemplados neste repositório devido a complexidade e utilizar mais linguagens de programação, fugir do foco didático e aprofundar no nível de Mestrado...*.
 
 ---
